@@ -11,7 +11,10 @@ local INNER = WIDTH - PAD * 2
 local ROW_HEIGHT = 34
 local WHITE = "Interface\\Buttons\\WHITE8X8"
 local LOGO = "Interface\\AddOns\\FirstAidAssistant\\Media\\Logo"
-ns.OPTIONS = { logo = LOGO, angle = 315, checks = { { "AUTO_OPEN", function() return ns.db.autoOpen end, function(v) ns.db.autoOpen = v end } } }
+ns.OPTIONS = { logo = LOGO, angle = 315, checks = {
+    { "AUTO_OPEN", function() return ns.db.autoOpen end, function(v) ns.db.autoOpen = v end },
+    { "BANDAGE_BUTTON", function() return ns.db.bandageButton end, function(v) ns.db.bandageButton = v; ns.UpdateBandageButton() end },
+} }
 local QUESTION = "Interface\\Icons\\INV_Misc_QuestionMark"
 
 -- Infirmary palette: dark slate with clean linen and red cross accents.
@@ -747,16 +750,22 @@ RefreshRecipesPage = function(skill)
             row.name:SetText(ns.GetSpellName(recipe.spell) or L["LOADING"])
             row.tipKind, row.tipID = "spell", recipe.spell
             row.skill:SetText(string.format(L["SKILL_SHORT"], recipe.skill))
+            local how
             if isKnown then
                 row.name:SetTextColor(unpack(C.green))
                 row.skill:SetTextColor(unpack(C.green))
-                row.how:SetText(L["RECIPE_KNOWN"])
+                how = L["RECIPE_KNOWN"]
             else
                 local ready = skill and skill >= recipe.skill
                 row.name:SetTextColor(unpack(C.text))
                 row.skill:SetTextColor(unpack(ready and C.gold or C.muted))
-                row.how:SetText(ns.RecipeHowText(recipe, 2))
+                how = ns.RecipeHowText(recipe, 2)
             end
+            local mats = ns.RecipeMatsText(recipe)
+            if mats then
+                how = how .. "\n" .. mats
+            end
+            row.how:SetText(how)
             local height = math.max(ROW_HEIGHT, 8 + 14 + 3 + row.how:GetStringHeight() + 6)
             row:SetHeight(height)
             row:ClearAllPoints()

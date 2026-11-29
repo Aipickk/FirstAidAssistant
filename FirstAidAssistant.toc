@@ -1,10 +1,10 @@
 ## Interface: 16001
 ## Title: First Aid Assistant
 ## Title-frFR: Assistant Secourisme
-## Notes: Shows your next First Aid step from 1 to 300, the cloth you need, every recipe and where to learn it, and the Expert and Artisan ranks.
-## Notes-frFR: Affiche ta prochaine étape de Secourisme de 1 à 300, le tissu nécessaire, chaque recette et où l'apprendre, et les rangs Expert et Artisan.
+## Notes: Shows your next First Aid step from 1 to 300, the cloth you need, every recipe with its materials and where to learn it, the Expert and Artisan ranks, and a one-click bandage button.
+## Notes-frFR: Affiche ta prochaine étape de Secourisme de 1 à 300, le tissu nécessaire, chaque recette avec ses composants et où l'apprendre, les rangs Expert et Artisan, et un bouton bandage en un clic.
 ## Author: Aipickk
-## Version: 1.0.5
+## Version: 1.1.0
 ## Category: Professions
 ## Category-frFR: Métiers
 ## IconTexture: Interface\AddOns\FirstAidAssistant\Media\Logo
@@ -17,4 +17,5 @@ Data.lua
 Sources.lua
 Core.lua
 UI.lua
+Bandage.lua
 Options.lua

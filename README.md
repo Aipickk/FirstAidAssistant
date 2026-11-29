@@ -7,7 +7,8 @@
 - Detects your First Aid skill and shows the current step of the route: the bandage, its range, and about how many crafts are left.
 - Lists the cloth for the rest of the step, with what you have in your bags and bank (green when you have enough, red when you don't).
 - Tells you where to get each recipe of the route: already known, at the trainer, the manual to buy and its vendor (for your faction), or the doctor who teaches the last bandages.
-- Recipes tab: all 30 First Aid recipes of WoW Forever (bandages, healing potions, anti-venoms, poultices, tourniquets, first aid kit and camp blueprints), sorted by skill, with what you already know in green and where to learn the rest: trainer, vendor and zone, monster with its zone and level, or quest with its zone and level.
+- Recipes tab: all 30 First Aid recipes of WoW Forever (bandages, healing potions, anti-venoms, poultices, tourniquets, first aid kit and camp blueprints), sorted by skill, with what you already know in green and where to learn the rest: trainer, vendor and zone, monster with its zone and level, or quest with its zone and level. Each recipe also lists its materials and where to get each one: Herbalism zones, monsters with their zone and level, vendors of your faction, Skinning, or other First Aid crafts.
+- **Bandage button**: a small button that uses your best bandage in one click (the best one in your bags that your skill allows), with how many you have and the seconds left on Recently Bandaged. Shift + drag to move it. Its attributes can only change out of combat, so a new bandage is picked when the fight ends.
 - Reminds you to train the next rank when you reach it: Journeyman at the trainer, the Expert book and who sells it, and the Artisan quest Triage with the doctor of your faction.
 - Shopping list from your current skill to 300, with a progress bar per cloth and a button to hide what you already have.
 - When you have not learned First Aid yet, it shows the trainers of your faction.
@@ -20,14 +21,15 @@
 - `/faid` or `/secours`: show or hide the window
 - `/faid list` or `/secours courses`: open the shopping list tab
 - `/faid recipes` or `/secours recettes`: open the recipes tab
-- `/faid reset`: move the window back to its default position
+- `/faid bandage` or `/secours bandage`: show or hide the bandage button
+- `/faid reset`: move the window and the bandage button back to their default positions
 - `/faid minimap` or `/secours minicarte`: show or hide the minimap button
 - `/faid help` or `/secours aide`: list the commands
 
 ## Minimap button and settings
 
 - A button sits around the minimap: left click opens or closes the window, right click opens the settings, and you can drag it around the minimap.
-- First Aid Assistant has its own page in the game menu: Options > AddOns > First Aid Assistant. It has a checkbox for the minimap button and one for opening automatically next to the First Aid window.
+- First Aid Assistant has its own page in the game menu: Options > AddOns > First Aid Assistant. It has a checkbox for the minimap button and one for opening automatically next to the First Aid window, and one for the bandage button.
 
 ## Notes
 
@@ -50,7 +52,8 @@ MIT. Made by Aipickk.
 - Détecte ta compétence de Secourisme et affiche l'étape actuelle de la route : le bandage, sa tranche et environ combien de fabrications il reste.
 - Liste le tissu pour finir l'étape, avec ce que tu as dans tes sacs et ta banque (en vert quand tu en as assez, en rouge sinon).
 - Indique où obtenir chaque recette de la route : déjà connue, chez le maître, le manuel à acheter et son vendeur (pour ta faction), ou le docteur qui enseigne les derniers bandages.
-- Onglet Recettes : les 30 recettes de Secourisme de WoW Forever (bandages, potions de soins, anti-venins, cataplasmes, garrots, trousse de soins et plans de camp), triées par compétence, avec ce que tu connais déjà en vert et où apprendre le reste : maître, vendeur et zone, monstre avec sa zone et son niveau, ou quête avec sa zone et son niveau.
+- Onglet Recettes : les 30 recettes de Secourisme de WoW Forever (bandages, potions de soins, anti-venins, cataplasmes, garrots, trousse de soins et plans de camp), triées par compétence, avec ce que tu connais déjà en vert et où apprendre le reste : maître, vendeur et zone, monstre avec sa zone et son niveau, ou quête avec sa zone et son niveau. Chaque recette affiche aussi ses composants et où trouver chacun : zones d'Herboristerie, monstres avec leur zone et leur niveau, vendeurs de ta faction, Dépeçage ou autres fabrications de Secourisme.
+- **Bouton bandage** : un petit bouton qui utilise ton meilleur bandage en un clic (le meilleur de tes sacs que ta compétence permet d'utiliser), avec combien il t'en reste et les secondes restantes de « Récemment bandé ». Maj + glisser pour le déplacer. Le jeu ne permet de changer son bandage qu'hors combat : le nouveau bandage est choisi à la fin du combat.
 - Te rappelle d'apprendre le rang suivant au bon moment : Compagnon chez le maître, le livre Expert et qui le vend, et la quête Artisan « Triage » avec le docteur de ta faction.
 - Liste de courses de ta compétence actuelle jusqu'à 300, avec une barre de progression par tissu et un bouton pour masquer ce que tu as déjà.
 - Si tu n'as pas encore appris le Secourisme, il affiche les maîtres de ta faction.
@@ -63,14 +66,15 @@ MIT. Made by Aipickk.
 - `/secours` ou `/faid` : afficher ou cacher la fenêtre (`/secourisme` marche aussi)
 - `/secours courses` ou `/faid list` : ouvrir l'onglet Courses
 - `/secours recettes` ou `/faid recipes` : ouvrir l'onglet Recettes
-- `/secours reset` : replacer la fenêtre à sa position de départ
+- `/secours reset` : replacer la fenêtre et le bouton bandage à leur position de départ
+- `/secours bandage` ou `/faid bandage` : afficher ou cacher le bouton bandage
 - `/secours minicarte` ou `/faid minimap` : afficher ou cacher le bouton de la minicarte
 - `/secours aide` ou `/faid help` : lister les commandes
 
 ## Bouton de la minicarte et réglages
 
 - Un bouton se trouve autour de la minicarte : clic gauche pour ouvrir ou fermer la fenêtre, clic droit pour les réglages, et tu peux le faire glisser autour de la minicarte.
-- Assistant Secourisme a sa page dans le menu du jeu : Options > AddOns > Assistant Secourisme. Elle contient une case pour le bouton de la minicarte et une pour l'ouverture automatique à côté de la fenêtre de Secourisme.
+- Assistant Secourisme a sa page dans le menu du jeu : Options > AddOns > Assistant Secourisme. Elle contient une case pour le bouton de la minicarte et une pour l'ouverture automatique à côté de la fenêtre de Secourisme, et une pour le bouton bandage.
 
 ## Remarques
 

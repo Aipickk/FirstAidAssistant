@@ -247,13 +247,29 @@ function ns.MaterialSourceText(itemID)
     if not src then
         return nil
     end
+    local L = ns.L
     local parts = {}
+    if src.gathered then
+        local zones = {}
+        for _, id in ipairs(src.gathered) do
+            local name = ns.ZoneName(id)
+            if name and #zones < 3 then
+                zones[#zones + 1] = name
+            end
+        end
+        parts[#parts + 1] = string.format(L["GATHERED"], table.concat(zones, ", "))
+    end
+    if src.drops then
+        parts[#parts + 1] = string.format(L["MAT_DROPPED"], ns.DropText(src, 2))
+    end
     local vendors = ns.VendorText(src.vendors, 2)
     if vendors ~= "" then
-        parts[#parts + 1] = string.format(ns.L["SOLD_BY_SHORT"], vendors)
+        parts[#parts + 1] = string.format(L["SOLD_BY_SHORT"], vendors)
+    elseif src.vendors and #parts == 0 then
+        parts[#parts + 1] = L["NO_VENDOR_FACTION"]
     end
     if src.note then
-        parts[#parts + 1] = ns.L[src.note]
+        parts[#parts + 1] = L[src.note]
     end
     return #parts > 0 and table.concat(parts, " ; ") or nil
 end
@@ -287,6 +303,30 @@ function ns.RecipeHowText(recipe, maxLines)
     local name = ns.GetItemName(recipe.item) or ns.L["LOADING"]
     local where = ns.RecipeSourceText(recipe.item, maxLines)
     return where and (name .. "\n" .. where) or name
+end
+
+-- Materials of a recipe, then one line per material saying where to get
+-- it. Empty when the recipe has no materials in ns.RECIPES.
+function ns.RecipeMatsText(recipe)
+    if not recipe.mats then
+        return nil
+    end
+    local L = ns.L
+    local names, lines = {}, {}
+    for _, mat in ipairs(recipe.mats) do
+        local name = ns.GetItemName(mat[1]) or L["LOADING"]
+        names[#names + 1] = string.format(L["MAT_COUNT"], mat[2], name)
+        local where = ns.MaterialSourceText(mat[1])
+        if where then
+            lines[#lines + 1] = string.format(L["MAT_WHERE"], name, where)
+        end
+    end
+    local head = string.format(L["MATS"], table.concat(names, ", "))
+    if recipe.makes and recipe.makes > 1 then
+        head = head .. " " .. string.format(L["MAKES"], recipe.makes)
+    end
+    table.insert(lines, 1, head)
+    return table.concat(lines, "\n")
 end
 
 function ns.KnowsRecipe(spellID)
@@ -458,6 +498,7 @@ local defaults = {
     hideDone = false,
     hideKnown = false,
     autoOpen = true,
+    bandageButton = true,
 }
 
 local function InitDB()
@@ -556,8 +597,13 @@ SlashCmdList["FIRSTAIDASSISTANT"] = function(msg)
         ns.ShowWindow("shop")
     elseif msg == "recipes" or msg == "recettes" then
         ns.ShowWindow("recipes")
+    elseif msg == "bandage" or msg == "bandages" then
+        ns.db.bandageButton = not ns.db.bandageButton
+        ns.UpdateBandageButton()
+        ns.Print(ns.db.bandageButton and L["BANDAGE_ON"] or L["BANDAGE_OFF"])
     elseif msg == "reset" then
         ns.ResetPosition()
+        ns.ResetBandagePosition()
         ns.Print(L["RESET_DONE"])
     elseif msg == "minimap" or msg == "minicarte" then
         local m = ns.db.minimap or {}

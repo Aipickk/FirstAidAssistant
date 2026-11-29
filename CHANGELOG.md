@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0
+
+- New **bandage button**: uses your best bandage in one click (the best one in your bags that your First Aid skill allows), shows how many you have left and the seconds left on Recently Bandaged. Shift + drag to move it, `/faid bandage` to show or hide it, and a checkbox in the settings. The game only lets addons change the bandage out of combat, so a new bandage is picked when the fight ends.
+- **Recipes tab**: every recipe now lists its materials, and where to get each one: Herbalism zones, monsters with their zone and level, vendors of your faction (drinks, herbs), trade or general supplies vendors, Skinning, or other First Aid crafts.
+
 ## 1.0.5
 
 - Fix: closing the profession window no longer brings back a window it had hidden on another profession tab. Closing the profession window now closes the assistants with it, including one you had opened with the minimap button.
@@ -37,6 +42,11 @@
 ---
 
 # Journal des modifications
+
+## 1.1.0
+
+- Nouveau **bouton bandage** : il utilise ton meilleur bandage en un clic (le meilleur de tes sacs que ta compétence de Secourisme permet d'utiliser), affiche combien il t'en reste et les secondes restantes de « Récemment bandé ». Maj + glisser pour le déplacer, `/secours bandage` pour l'afficher ou le cacher, et une case dans les réglages. Le jeu ne laisse les addons changer de bandage qu'hors combat : le nouveau bandage est choisi à la fin du combat.
+- **Onglet Recettes** : chaque recette affiche maintenant ses composants et où trouver chacun : zones d'Herboristerie, monstres avec leur zone et leur niveau, vendeurs de ta faction (boissons, herbes), marchands de fournitures de métier ou générales, Dépeçage, ou autres fabrications de Secourisme.
 
 ## 1.0.5
 
