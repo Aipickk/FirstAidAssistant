@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Fix: moving the bandage button with Shift + drag no longer uses a bandage. A click with Shift held now does nothing.
+
 ## 1.1.0
 
 - New **bandage button**: uses your best bandage in one click (the best one in your bags that your First Aid skill allows), shows how many you have left and the seconds left on Recently Bandaged. Shift + drag to move it, `/faid bandage` to show or hide it, and a checkbox in the settings. The game only lets addons change the bandage out of combat, so a new bandage is picked when the fight ends.
@@ -42,6 +46,10 @@
 ---
 
 # Journal des modifications
+
+## 1.1.1
+
+- Correction : déplacer le bouton bandage avec Maj + glisser n'utilise plus de bandage. Un clic avec Maj enfoncé ne fait plus rien.
 
 ## 1.1.0
 

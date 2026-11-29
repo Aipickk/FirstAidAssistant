@@ -141,6 +141,9 @@ local function Build()
     button:SetBackdropBorderColor(0.86, 0.30, 0.32, 1)
     button:RegisterForClicks("AnyUp", "AnyDown")
     button:SetAttribute("type", "item")
+    -- Shift is kept for moving the button: a click with Shift held does
+    -- nothing (an action type with no handler).
+    button:SetAttribute("shift-type*", "none")
 
     button.icon = button:CreateTexture(nil, "ARTWORK")
     button.icon:SetPoint("TOPLEFT", 1, -1)
