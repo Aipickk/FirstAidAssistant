@@ -2,6 +2,10 @@
 
 ## 1.1.1
 
+- Fix: Shift + click on the bandage button no longer uses a bandage. Shift + drag only moves the button.
+
+## 1.1.1
+
 - Fix: moving the bandage button with Shift + drag no longer uses a bandage. A click with Shift held now does nothing.
 
 ## 1.1.0
@@ -46,6 +50,10 @@
 ---
 
 # Journal des modifications
+
+## 1.1.1
+
+- Correction : Maj + clic sur le bouton bandage n'utilise plus de bandage. Maj + glisser déplace seulement le bouton.
 
 ## 1.1.1
 
