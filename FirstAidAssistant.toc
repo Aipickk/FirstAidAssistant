@@ -4,7 +4,7 @@
 ## Notes: Shows your next First Aid step from 1 to 300, the cloth you need, every recipe and where to learn it, and the Expert and Artisan ranks.
 ## Notes-frFR: Affiche ta prochaine étape de Secourisme de 1 à 300, le tissu nécessaire, chaque recette et où l'apprendre, et les rangs Expert et Artisan.
 ## Author: Aipickk
-## Version: 1.0.0
+## Version: 1.0.1
 ## Category: Professions
 ## Category-frFR: Métiers
 ## IconTexture: Interface\AddOns\FirstAidAssistant\Media\Logo
