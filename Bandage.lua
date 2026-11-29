@@ -141,6 +141,9 @@ local function Build()
     button:SetBackdropBorderColor(0.86, 0.30, 0.32, 1)
     button:RegisterForClicks("AnyUp", "AnyDown")
     button:SetAttribute("type", "item")
+    -- Left click bandages you, right click bandages your target.
+    button:SetAttribute("unit1", "player")
+    button:SetAttribute("unit2", "target")
     -- Shift + click only moves the button: no action with Shift held.
     button:SetAttribute("shift-type*", "")
     -- Shift is kept for moving the button: a click with Shift held does

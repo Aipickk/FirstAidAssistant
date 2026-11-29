@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+
+- Bandage button: right click now bandages your target (a friendly player or your pet). Left click still bandages you.
+
 ## 1.1.1
 
 - Fix: Shift + click on the bandage button no longer uses a bandage. Shift + drag only moves the button.
@@ -50,6 +54,10 @@
 ---
 
 # Journal des modifications
+
+## 1.2.0
+
+- Bouton bandage : le clic droit bande maintenant ta cible (un joueur ami ou ton familier). Le clic gauche te bande toujours.
 
 ## 1.1.1
 
