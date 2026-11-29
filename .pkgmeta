@@ -1,0 +1,5 @@
+package-as: FirstAidAssistant
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown

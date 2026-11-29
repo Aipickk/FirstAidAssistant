@@ -1,0 +1,31 @@
+# Changelog
+
+## 1.0.0
+
+- First release for WoW Forever (interface 16001).
+- First Aid route from 1 to 300, from Wowhead's leveling guide (November 2026).
+- Current step, crafts left and cloth with bag and bank counts.
+- Where to get each recipe of the route (trainer, manual and its vendor for your faction, Triage doctor).
+- Recipes tab: the 30 First Aid recipes of WoW Forever with where to learn each one (trainer, vendor, monster, quest).
+- Next rank reminder: Journeyman, the Expert book and its vendor, the Artisan quest Triage.
+- Shopping list from your skill to 300.
+- Opens automatically next to the First Aid window (can be turned off).
+- Minimap button and settings page in Options > AddOns.
+- English and French.
+
+---
+
+# Journal des modifications
+
+## 1.0.0
+
+- Première version pour WoW Forever (interface 16001).
+- Route de Secourisme de 1 à 300, d'après le guide de montée de Wowhead (novembre 2026).
+- Étape actuelle, fabrications restantes et tissu avec le compte des sacs et de la banque.
+- Où obtenir chaque recette de la route (maître, manuel et son vendeur pour ta faction, docteur de la quête Triage).
+- Onglet Recettes : les 30 recettes de Secourisme de WoW Forever, avec où apprendre chacune (maître, vendeur, monstre, quête).
+- Rappel du rang suivant : Compagnon, le livre Expert et son vendeur, la quête Artisan « Triage ».
+- Liste de courses de ta compétence jusqu'à 300.
+- S'ouvre automatiquement à côté de la fenêtre de Secourisme (désactivable).
+- Bouton de la minicarte et page de réglages dans Options > AddOns.
+- Français et anglais.
