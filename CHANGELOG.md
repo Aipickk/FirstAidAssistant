@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.2
+
+- Step tab: "To get: Manual: ..." instead of "Recipe to get: Manual: ...".
+- The skill bar text now has a soft shadow instead of a thick outline: cleaner and still readable over the filled bar.
+- The window now sits above the game's unit frames and other buttons, which no longer show through it.
+- Shopping list: the "Hide ready" button is hidden while the profession isn't learned.
+
 ## 1.3.1
 
 - The bandage button now sits below the addon windows, so it no longer covers the bottom of a window opened over it.
@@ -63,6 +70,13 @@
 ---
 
 # Journal des modifications
+
+## 1.3.2
+
+- Onglet Étape : « À obtenir : Manuel : ... » au lieu de « Recette à obtenir : Manuel : ... ».
+- Le texte de la barre de compétence a maintenant une ombre légère au lieu d'un contour épais : plus net, toujours lisible sur la barre remplie.
+- La fenêtre passe au-dessus des cadres de personnage du jeu et des autres boutons, qui ne s'affichent plus par-dessus.
+- Liste de courses : le bouton « Masquer réunis » est caché tant que le métier n'est pas appris.
 
 ## 1.3.1
 
