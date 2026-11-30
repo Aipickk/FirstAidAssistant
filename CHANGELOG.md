@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0
+
+- New look, "Emergency": dark monitor screen with fine lines, a red glow and teal accents, so the window can be recognised at a glance.
+- New fonts: Rajdhani for titles and text (SIL Open Font License, in Media\Fonts). If the game can't load them, it keeps its own font.
+
 ## 1.2.0
 
 - Bandage button: right click now bandages your target (a friendly player or your pet). Left click still bandages you.
@@ -50,6 +55,11 @@
 ---
 
 # Journal des modifications
+
+## 1.3.0
+
+- Nouvelle apparence, « Urgences » : écran de moniteur sombre avec de fines lignes, une lueur rouge et des touches turquoise, pour reconnaître la fenêtre au premier coup d'œil.
+- Nouvelles polices : Rajdhani pour les titres et le texte (licence SIL Open Font License, dans Media\Fonts). Si le jeu ne peut pas les charger, il garde sa propre police.
 
 ## 1.2.0
 
