@@ -134,7 +134,8 @@ end
 local function Build()
     button = CreateFrame("Button", "FirstAidAssistantBandageButton", UIParent, "SecureActionButtonTemplate, BackdropTemplate")
     button:SetSize(SIZE, SIZE)
-    button:SetFrameStrata("MEDIUM")
+    button:SetFrameStrata("LOW") -- below the addon windows, which are MEDIUM
+    button:SetFrameLevel(50)
     button:SetClampedToScreen(true)
     button:SetBackdrop({ bgFile = WHITE, edgeFile = WHITE, edgeSize = 1 })
     button:SetBackdropColor(0, 0, 0, 0.6)

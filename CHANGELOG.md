@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.1
+
+- The bandage button now sits below the addon windows, so it no longer covers the bottom of a window opened over it.
+- Zone names no longer show the English name in brackets after the French one ("Gangrebois (Felwood)"), and Thunder Bluff is written in French on a French client.
+- The skill bar text is outlined, so it stays readable over the filled part of the bar.
+- Shorter source line at the bottom of the window, so it no longer runs into the border.
+- Counts now read "3 / 20" in French, with no more "1 objets".
+
 ## 1.3.0
 
 - New look, "Emergency": dark monitor screen with fine lines, a red glow and teal accents, so the window can be recognised at a glance.
@@ -55,6 +63,14 @@
 ---
 
 # Journal des modifications
+
+## 1.3.1
+
+- Le bouton bandage passe sous les fenêtres des addons : il ne cache plus le bas d'une fenêtre ouverte par-dessus.
+- Les noms de zone n'affichent plus le nom anglais entre parenthèses (« Gangrebois (Felwood) »), et Thunder Bluff s'écrit Les Pitons-du-Tonnerre sur un client français.
+- Le texte de la barre de compétence est entouré d'un contour : il reste lisible sur la partie remplie de la barre.
+- Ligne de source plus courte en bas de la fenêtre : elle ne déborde plus sur la bordure.
+- Les compteurs s'écrivent « 3 / 20 » : plus de « 1 objets ».
 
 ## 1.3.0
 
