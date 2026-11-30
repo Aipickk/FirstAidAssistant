@@ -76,7 +76,7 @@
 - Onglet Étape : « À obtenir : Manuel : ... » au lieu de « Recette à obtenir : Manuel : ... ».
 - Le texte de la barre de compétence a maintenant une ombre légère au lieu d'un contour épais : plus net, toujours lisible sur la barre remplie.
 - La fenêtre passe au-dessus des cadres de personnage du jeu et des autres boutons, qui ne s'affichent plus par-dessus.
-- Liste de courses : le bouton « Masquer réunis » est caché tant que le métier n'est pas appris.
+- Liste de courses : le bouton « Masquer prêts » est caché tant que le métier n'est pas appris.
 
 ## 1.3.1
 
