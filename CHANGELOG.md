@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.4
+
+- French client: the names WoW Forever added since Classic (vendors, trainers, monsters and quests) are now in French too, from Wowhead's French WoW Forever pages.
+
 ## 1.3.3
 
 - French client: the names of vendors, trainers, monsters, quests and containers are now in French ("Morag le tavernier", "Commandant Printeval"). Names WoW Forever added since Classic stay in English for now.

@@ -4,9 +4,12 @@ if GetLocale() ~= "frFR" then return end
 
 -- French names of the vendors, trainers, monsters, quests and containers shown by the addon (English name -> French
 -- name), from the French World of Warcraft Classic database (pfQuest,
--- github.com/shagu/pfQuest). Names WoW Forever added since Classic stay
--- in English. Generated: do not edit by hand.
+-- github.com/shagu/pfQuest) and, for the names WoW Forever added since
+-- Classic, from Wowhead's French WoW Forever pages. Generated: do not edit
+-- by hand.
 ns.NAMES_FR = {
+    ["A Rest Without Pain"] = "Un repos sans douleur",
+    ["Angelique Butler"] = "Angélique Bouteleur",
     ["Argent Quartermaster Hasana"] = "Intendante de l'Aube d'argent Hasana",
     ["Argent Quartermaster Lightspark"] = "Intendant d'argent Feuzopoudre",
     ["Balai Lok'Wein"] = "Zen'Balai",
@@ -32,8 +35,10 @@ ns.NAMES_FR = {
     ["Lesser Water Elemental"] = "Elémentaire d'eau inférieur",
     ["Lokhtos Darkbargainer"] = "Lokhtos Sombrescompte",
     ["Lost One Muckdweller"] = "Marche-boue Perdu",
+    ["Melasa Fairmend"] = "Melasa Bonsoin",
     ["Murloc Flesheater"] = "Dévoreur murloc",
     ["Murloc Minor Tidecaller"] = "Maître des flots murloc mineur",
+    ["Naleeia Tattermend"] = "Naleeia Racommode",
     ["Nissa Firestone"] = "Nissa Pierre-de-feu",
     ["Nixxrax Fillamug"] = "Nixxrax Razlebock",
     ["Nurse Neela"] = "Infirmière Neela",
