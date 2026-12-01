@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.3
+
+- French client: the names of vendors, trainers, monsters, quests and containers are now in French ("Morag le tavernier", "Commandant Printeval"). Names WoW Forever added since Classic stay in English for now.
+
 ## 1.3.2
 
 - Step tab: "To get: Manual: ..." instead of "Recipe to get: Manual: ...".
