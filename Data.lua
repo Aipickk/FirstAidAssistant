@@ -178,9 +178,11 @@ ns.SOURCES = {
 }
 
 -- The doctors who give the Artisan quest Triage (character level 35,
--- First Aid 225) and teach the last bandages at 240, 260 and 290.
--- Wowhead's guides say this works as in Classic; it is not yet confirmed
--- on a live realm.
+-- First Aid 225/225) and teach the last bandages at 240, 260 and 290
+-- (Wowhead's First Aid guide for Forever, 5 December 2026). The Trauma
+-- quest (Nissa Firestone, Arnok) is only a breadcrumb: not needed, as the
+-- guide and the players on Wowhead say. Only one player at a time can do
+-- Triage on Forever, so the doctor can offer nothing for a few minutes.
 ns.DOCTORS = {
     { "Doctor Gustaf VanHowzen", { 15 }, "A" },
     { "Doctor Gregory Victor", { 45 }, "H" },

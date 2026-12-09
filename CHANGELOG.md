@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.5
+
+- Artisan rank reminder: Triage needs 225/225 First Aid; the doctor (Doctor Gustaf VanHowzen in Theramore, Doctor Gregory Victor in Hammerfall) then teaches the bandages at 240, 260 and 290, as Wowhead's First Aid guide for Forever now confirms (5 December 2026).
+- Only one player at a time can do Triage on Forever: if the doctor offers nothing, wait a few minutes. The Trauma quest (Nissa Firestone, Arnok) is only an introduction and is not needed.
+
 ## 1.3.4
 
 - French client: the names WoW Forever added since Classic (vendors, trainers, monsters and quests) are now in French too, from Wowhead's French WoW Forever pages.
@@ -78,6 +83,11 @@
 ---
 
 # Journal des modifications
+
+## 1.3.5
+
+- Rappel du rang Artisan : Triage demande 225/225 en Secourisme ; le docteur (Docteur Gustaf VanHowzen à Theramore, Docteur Gregory Victor à Trépas-d'Orgrim) apprend ensuite les bandages à 240, 260 et 290, comme le confirme maintenant le guide Secourisme de Wowhead pour Forever (5 décembre 2026).
+- Un seul joueur à la fois peut faire Triage sur Forever : si le docteur ne te propose rien, attends quelques minutes. La quête Trauma (Nissa Firestone, Arnok) n'est qu'une introduction, pas obligatoire.
 
 ## 1.3.2
 
