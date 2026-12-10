@@ -15,6 +15,7 @@
 - Opens by itself next to the First Aid window, and closes with it. You can turn this off in the settings.
 - Recipe and item names come from the game, so they appear in your client's language. The interface is in English and French.
 - Hover a recipe or a cloth to see its tooltip.
+- **Camp tab**: the camp objects of the profession (First Aid Kit (trainer, skill 20), Toxin Study (blueprint from Commander Springvale, Shadowfang Keep, skill 140) and Plague Doctor's Laboratory (blueprint from Doctor Theolen Krastinov, Scholomance, skill 300)), whether you know each one, and its materials. Below, every reputation your recipes ask for: your standing, how much you still need, and how to gain it (repeatable turn-ins with the items and how many, quests and zones). Recipes sold against a reputation also show how much you still need.
 
 ## Commands
 
@@ -68,6 +69,7 @@ The window uses Rajdhani, under the SIL Open Font License (license files in Medi
 - S'ouvre tout seul à côté de la fenêtre de Secourisme et se ferme avec elle. Tu peux le désactiver dans les réglages.
 - Les noms des recettes et des objets viennent du jeu, dans la langue de ton client. L'interface est en français et en anglais.
 - Survole une recette ou un tissu pour voir son infobulle.
+- **Onglet Camp** : les objets de camp du métier (Trousse de premiers soins (maître, compétence 20), Étude des toxines (plan sur le Commandant Printeval, Donjon d'Ombrecroc, compétence 140) et Laboratoire de médecin de peste (plan sur le Docteur Theolen Krastinov, Scholomance, compétence 300)), si tu connais chacun, et ses composants. En dessous, chaque réputation que demandent tes recettes : où tu en es, combien il te manque et comment la gagner (objets à rendre en boucle et combien, quêtes et zones). Les recettes vendues contre une réputation indiquent aussi combien il te manque.
 
 ## Commandes
 

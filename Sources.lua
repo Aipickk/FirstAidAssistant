@@ -136,7 +136,15 @@ function ns.RecipeSourceText(itemID, max)
     local lines = {}
     local vendors = ns.VendorText(src.vendors, 2)
     if vendors ~= "" then
-        lines[#lines + 1] = string.format(L["SOLD_BY"], vendors)
+        local line = string.format(L["SOLD_BY"], vendors)
+        if src.rep and L["REP_" .. src.rep[2]] then
+            -- reputation the vendor asks for, e.g. Argent Dawn - Honored,
+            -- and how much the player still needs (Reputation.lua)
+            local short = ns.RepShort and ns.RepShort(src.rep[1], src.rep[2]) or ""
+            local name = ns.RepName and ns.RepName(src.rep[1]) or ns.LocName(src.rep[1])
+            line = line .. string.format(L["REP_NEEDED"], name, L["REP_" .. src.rep[2]] .. short)
+        end
+        lines[#lines + 1] = line
     end
     if src.drops and src.world then
         -- dropped by many monsters: give two examples

@@ -105,7 +105,7 @@ ns.SOURCES = {
     [6454]   = { spell = 7935, world = true, dropCount = 290,
                  drops = { { "Defias Inmate", { 717 }, "24-25" }, { "Fallenroot Shadowstalker", { 719 }, "23-25" } } },
     -- Formula: Powerful Anti-Venom (Argent Dawn, Honored)
-    [19442]  = { spell = 23787, note = "ARGENT_HONORED",
+    [19442]  = { spell = 23787, rep = { "Argent Dawn", "H" },
                  vendors = { { "Quartermaster Miranda Breechlock", { 139 }, "AH" }, { "Argent Quartermaster Lightspark", { 28 }, "AH" },
                              { "Argent Quartermaster Hasana", { 85 }, "AH" } } },
     -- New WoW Forever manuals and blueprints

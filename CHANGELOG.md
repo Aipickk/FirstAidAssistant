@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0
+
+- New **Camp** tab: the camp objects of the profession, whether you know each one, where to learn it and its materials: First Aid Kit (trainer, skill 20), Toxin Study (blueprint from Commander Springvale, Shadowfang Keep, skill 140) and Plague Doctor's Laboratory (blueprint from Doctor Theolen Krastinov, Scholomance, skill 300).
+- Reputations in the Camp tab: every reputation your recipes ask for, your standing, how much you still need for the highest standing asked, and how to gain it (repeatable turn-ins with the items and how many, quests and zones).
+- Recipes sold against a reputation now show how much reputation you still need, or "reached".
+- The reputation each reputation recipe asks for (Timbermaw Hold, Argent Dawn, Thorium Brotherhood, Zandalar Tribe, Cenarion Circle, Nightclaw Druids, Earthen Ring, Kirin Tor, Barkskin Burrow) is now shown, from Wowhead's WoW Forever database.
+- Shorter tab names (Step, Shopping) so the four tabs fit.
+
 ## 1.3.5
 
 - Artisan rank reminder: Triage needs 225/225 First Aid; the doctor (Doctor Gustaf VanHowzen in Theramore, Doctor Gregory Victor in Hammerfall) then teaches the bandages at 240, 260 and 290, as Wowhead's First Aid guide for Forever now confirms (5 December 2026).
