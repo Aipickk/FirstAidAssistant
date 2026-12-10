@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1
+
+- Fix: the first time you opened the window after logging in, some of its texts could stay empty until a /reload. The window's fonts now load as soon as you log in, and its texts are written again once the fonts are ready.
+
 ## 1.4.0
 
 - New **Camp** tab: the camp objects of the profession, whether you know each one, where to learn it and its materials: First Aid Kit (trainer, skill 20), Toxin Study (blueprint from Commander Springvale, Shadowfang Keep, skill 140) and Plague Doctor's Laboratory (blueprint from Doctor Theolen Krastinov, Scholomance, skill 300).
