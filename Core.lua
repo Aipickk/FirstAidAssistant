@@ -500,6 +500,7 @@ local defaults = {
     hideKnown = false,
     autoOpen = true,
     bandageButton = true,
+    showPrices = true,
 }
 
 local function InitDB()

@@ -11,6 +11,7 @@
 - **Bandage button**: a small button that uses your best bandage in one click (the best one in your bags that your skill allows), with how many you have and the seconds left on Recently Bandaged. Left click bandages you, right click bandages your target (a friendly player or your pet). Shift + drag to move it. Its attributes can only change out of combat, so a new bandage is picked when the fight ends.
 - Reminds you to train the next rank when you reach it: Journeyman at the trainer, the Expert book and who sells it, and the Artisan quest Triage with the doctor of your faction.
 - Shopping list from your current skill to 300, with a progress bar per cloth and a button to hide what you already have.
+- **Auction House prices**: each missing material shows what it costs at the Auction House, with the total for the current step and for the whole shopping list. Prices come from your own Auction House searches, from Gold Rush when it is installed (full scans), or from Auctionator or TSM. The tooltip shows the price of one unit, where it comes from and how old it is. Materials sold by a merchant (threads, dyes, salt, flux, vials, spices...) are left out. Can be turned off in the settings.
 - When you have not learned First Aid yet, it shows the trainers of your faction.
 - Opens by itself next to the First Aid window, and closes with it. You can turn this off in the settings.
 - Recipe and item names come from the game, so they appear in your client's language. The interface is in English and French.
@@ -21,6 +22,7 @@
 
 - `/faid` or `/secours`: show or hide the window
 - `/faid list` or `/secours courses`: open the shopping list tab
+- **Prix à l'hôtel des ventes** : chaque composant qui manque affiche son prix à l'hôtel des ventes, avec le total pour l'étape en cours et pour toute la liste de courses. Les prix viennent de tes propres recherches à l'hôtel des ventes, de Gold Rush s'il est installé (relevés complets), ou d'Auctionator ou TSM. L'infobulle montre le prix d'une unité, d'où il vient et de quand il date. Les composants vendus par un marchand (fils, teintures, sel, flux, fioles, épices…) sont laissés de côté. Se désactive dans les réglages.
 - `/faid recipes` or `/secours recettes`: open the recipes tab
 - `/faid bandage` or `/secours bandage`: show or hide the bandage button
 - `/faid reset`: move the window and the bandage button back to their default positions
